@@ -6,6 +6,6 @@
 
 [Commit-Convention](Commit_Convention)
 
-[Git-Convention](Git_Convention)
+[Code-Convention](Code_Convention)
 
 ## 💡 Trouble Shooting
