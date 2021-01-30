@@ -8,4 +8,4 @@
 
 [Git-Convention](Git_Convention)
 
-## 📚 기술 정리
+## 💡 Trouble Shooting
