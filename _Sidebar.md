@@ -2,4 +2,4 @@
 
 ## 👀 Ground Rule
 
-Honor-Code(Honor-Code)
+Honor-Code(Honor_Code)
