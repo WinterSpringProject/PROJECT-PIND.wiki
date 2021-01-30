@@ -4,7 +4,7 @@
 
 [Honor-Code](Honor_Code)
 
-[Code-Convention](Code_Convention)
+[Commit-Convention](Commit_Convention)
 
 [Git-Convention](Git_Convention)
 
