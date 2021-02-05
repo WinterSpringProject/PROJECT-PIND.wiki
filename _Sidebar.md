@@ -2,11 +2,11 @@
 
 ## 👀 Ground Rule
 
-[Honor-Code](Honor_Code)
+[Honor Code](Honor_Code)
 
-[Commit-Convention](Commit_Convention)
+[Commit Convention](Commit_Convention)
 
-[Code-Convention](Code_Convention)
+[Code Convention](Code_Convention)
 
 ## 📃 Specification
 
