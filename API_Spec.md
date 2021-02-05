@@ -29,7 +29,7 @@
 
 | Description           | Method | URL                           | Body Request            | Response                     |
 | --------------------- | ------ | ----------------------------- | ----------------------- | ---------------------------- |
-| project 중심 목록조회 | GET    | /participate/{project_id}     |                         | {Member 정보, role}          |
+| 목록조회 | GET    | /participate/{project_id}     |                         | {Member 정보, role}          |
 | 등록                  | POST   | /participate/register         | {member_id, project_id} | {member_name, project_title} |
 | 수정                  | PUT    | /participate/{participate_id} |                         | {member_name, role}          |
 | 삭제                  | DELETE | /participate/{participate_id} |                         | {member_name, project_title} |
