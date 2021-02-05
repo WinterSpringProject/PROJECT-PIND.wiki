@@ -8,7 +8,11 @@
 
 [Code-Convention](Code_Convention)
 
-## 📃 [API Spec.](API_Spec)
+## 📃 Specification
+
+[API Spec.](API_Spec)
+
+[Class Spec.](Class_Spec)
 
 ## 👨‍👨‍👦‍👦 Meeting
 
