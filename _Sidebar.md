@@ -10,9 +10,11 @@
 
 ## 📃 Specification
 
-[API Spec.](API_Spec)
+[API](API_Spec)
 
-[Class Spec.](Class_Spec)
+[View](View)
+
+[Class](Class_Spec)
 
 ## 👨‍👨‍👦‍👦 Meeting
 
