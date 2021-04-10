@@ -280,7 +280,7 @@ ReplyDTO {
 
 
 
-# Participate
+# Participate (x)
 
 | Description | Method | URL                           | Request        | Response                                             |
 | ----------- | ------ | ----------------------------- | -------------- | ---------------------------------------------------- |
@@ -291,7 +291,7 @@ ReplyDTO {
 
 
 
-# Region & Subject
+# Region & Subject  (x)
 
 | Description  | Method | URL                    | Request | Response   |
 | ------------ | ------ | ---------------------- | ------- | ---------- |
