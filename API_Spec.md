@@ -14,9 +14,9 @@ MemberDTO {             // 추후 변경될 부분이 있을듯
 ProjectDTO {
   id : Long,                                 // Project 식별자 id(클수록 나중에 생성된 Project)
   title : String,                            // Proiect 제목
-  descripton : String,                       // Project 설명
- 	content : String,			                     // Project 내용
- 	status : Enum["RECRUIT", "PROCEED", "END"] // 상태정보(RECRUIT:모집중, PROCESS:진행중, END:종료)
+  description : String,                       // Project 설명
+  content : String,                          // Project 내용
+  status : Enum["RECRUIT", "PROCEED", "END"] // 상태정보(RECRUIT:모집중, PROCESS:진행중, END:종료)
   subject : SubjectDTO,                      // 주제 정보
   region : RegionDTO,                        // 지역 정보
   participateNum : Long                      // 참여자 인원수 
@@ -61,12 +61,12 @@ PageResultDTO {
 
 ```
 FileDTO {
-	uploadFile : File,        // 전송할 또는 전송받을 파일(사진)
-	uuid : String,						// 파일이 저장될때 파일 이름앞에 붙는 uuid
-	path : String,						// 파일이 저장되는 경로
-	fileName : String,				// 파일의 이름
-	url : String,							// 파일을 요청할때 사용하는 url(path/uuid_filename)
-	thumbnailURL : String     // 사진의 경우 썸네일을 요청할때 사용하는 url(path/s_uuid_filename)
+  uploadFile : File,        // 전송할 또는 전송받을 파일(사진)
+  uuid : String,            // 파일이 저장될때 파일 이름앞에 붙는 uuid
+  path : String,            // 파일이 저장되는 경로
+  fileName : String,        // 파일의 이름
+  url : String,             // 파일을 요청할때 사용하는 url(path/uuid_filename)
+  thumbnailURL : String     // 사진의 경우 썸네일을 요청할때 사용하는 url(path/s_uuid_filename)
 }
 ```
 
@@ -148,7 +148,7 @@ ReplyDTO {
       },
       "startDate": "2021-05-09T20:54:50.823579",
       "maxParticipateNum": 100,
-			"file": {                   // project이미지가 없으면 null 있으면 값이 담겨있다. 
+      "file": {                   // project이미지가 없으면 null 있으면 값이 담겨있다. 
         "uploadFile": null,
         "uuid": "9fb1eee7-50ec-4995-8056-3357044169b1",
         "path": "2021/4/10",
@@ -179,15 +179,15 @@ ReplyDTO {
 
 ```
 {
-	"id": 50,
-	"title": "50번째 project!!",
-	"description": "50번째 project 입니다.~~~",
-	"content": "Lorem Ipsum .... ",
-	"status": "END",
-	"subject": {
-			"id": 1,
-			"subject1": "프로그래밍",
-			"subject2": "자바"
+    "id": 50,
+    "title": "50번째 project!!",
+    "description": "50번째 project 입니다.~~~",
+    "content": "Lorem Ipsum .... ",
+    "status": "END",
+    "subject": {
+       "id": 1,
+       "subject1": "프로그래밍",
+       "subject2": "자바"
    },
    "region": {
        "id": 1,
@@ -197,15 +197,15 @@ ReplyDTO {
    },
    "participateNum": 50,
    "leader": {
-   		"id": 50,
-   		"email": null,            // 항상 null 담겨있음.
-   		"name": "member50",
-   		"regDate": null,          // 항상 null 담겨있음.
-   		"modDate": null           // 항상 null 담겨있음.
+       "id": 50,
+       "email": null,            // 항상 null 담겨있음.
+       "name": "member50",
+       "regDate": null,          // 항상 null 담겨있음.
+       "modDate": null           // 항상 null 담겨있음.
    },
    "startDate": "2021-05-09T20:54:50.823579",
    "maxParticipateNum": 100,
-	 "file": {                   // project이미지가 없으면 null 있으면 값이 담겨있다. 
+   "file": {                   // project이미지가 없으면 null 있으면 값이 담겨있다. 
       "uploadFile": null,
       "uuid": "9fb1eee7-50ec-4995-8056-3357044169b1",
       "path": "2021/4/10",
