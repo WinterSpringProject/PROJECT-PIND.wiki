@@ -72,13 +72,13 @@ FileDTO {
 
 ```
 ReplyDTO {
-  id : Long,                   // Reply 식별자 id(클수록 나중에 생성된 Reply)     
-  project_id : Long,					 // Reply가 등록된 Project의 id
-  member_id : Long,            // Reply를 등록한 Member의 id
-  member_name : String,        // Reply를 등록한 Member의 name
-  content : String,            // Reply 내용 
-  regDate	String($date-time),  // Reply 등록한 날짜
-  modDate : String($date-time) // Reply 수정한 날짜
+  id : Long,                     // Reply 식별자 id(클수록 나중에 생성된 Reply)     
+  project_id : Long,             // Reply가 등록된 Project의 id
+  member_id : Long,              // Reply를 등록한 Member의 id
+  member_name : String,          // Reply를 등록한 Member의 name
+  content : String,              // Reply 내용 
+  regDate : String($date-time),  // Reply 등록한 날짜
+  modDate : String($date-time)   // Reply 수정한 날짜
 }
 ```
 
