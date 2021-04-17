@@ -96,6 +96,7 @@ ReplyDTO {
 
 <details>
 <summary> <b> 전체 조회 Request Sample </b>  </summary>
+
 ```
 - 검색조건을 주지 않고, 페이지당 10개의 프로젝트를 조회할때, 1번째 페이지 요청 
 >> /project/list
