@@ -90,7 +90,7 @@ ReplyDTO {
 | ----------- | ------ | --------------------- | ------------------------------------------------------------ | --------------------------- |
 | 전체 조회   | GET    | /project/list         | page : 조회할 페이지번호(default:1)<br />size : 페이지당 조회 데이터 수(default:10)<br />type: 검색조건(title-content-leader)<br />keyword : 검색할 키워드 | PageResultDTO\<ProjectDTO\> |
 | 조회        | GET    | /project/{project_id} | X                                                            | ProjectDTO                  |
-| 등록        | POST   | /project              | ProjectDTO                                                   | {projectTitle : String}     |
+| 등록        | POST   | /project              | form-data에 담아서 전송!<br />project : ProjectDTO<br />file : 이미지파일 | {projectTitle : String}     |
 | 수정        | PUT    | /project              | ProjectDTO                                                   | {projectTitle : String}     |
 | 삭제        | DELETE | /project/{project_id} | X                                                            | {projectTitle : String}     |
 
@@ -133,7 +133,7 @@ ReplyDTO {
         "subject2": "자바"
       },
       "region": {
-        "id": 1,
+        "id": 1144012000,
         "region1": "서울시",
         "region2": "마포구",
         "region3": "서교동"
@@ -190,7 +190,7 @@ ReplyDTO {
        "subject2": "자바"
    },
    "region": {
-       "id": 1,
+       "id": 1144012000,
        "region1": "서울시",
        "region2": "마포구",
        "region3": "서교동"
@@ -223,15 +223,19 @@ ReplyDTO {
 <summary> <b> 등록 Request Sample </b>  </summary>
 
 ```
+form-data에 담아서 전송!! (file : 프로젝트이미지파일, project : ProjectDTO)
+
+ProjectDTO 아래와 같이 구성
+         ↓↓↓ 
 {
-  "title": "project title"
+  "title": "project title",
   "description": "project description",
   "content" : "project content ~~~~~~~",
   "leader": {
     "id": 2
   },
   "region": {
-    "id": 1
+    "id": 1144012000
   },
   "subject": {
     "id": 2
@@ -253,7 +257,7 @@ ReplyDTO {
   "description": "수정 description",
   "content" : "project content ~~~~~~~",
   "region": {
-    "id": 3
+    "id": 1168010300
   },
   "subject": {
     "id": 4
