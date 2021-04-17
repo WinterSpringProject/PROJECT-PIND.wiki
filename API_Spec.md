@@ -37,7 +37,7 @@ SubjectDTO {
 
 ```
 RegionDTO {
-  id : Long,              // Region 식별자 id
+  id : Long,              // Region 식별자 id (법정동코드)
   region1 : String,       // 시 
   region2 : String,       // 구
   region3 : String        // 동
@@ -96,8 +96,6 @@ ReplyDTO {
 
 <details>
 <summary> <b> 전체 조회 Request Sample </b>  </summary>
-
-
 ```
 - 검색조건을 주지 않고, 페이지당 10개의 프로젝트를 조회할때, 1번째 페이지 요청 
 >> /project/list
@@ -284,6 +282,58 @@ ProjectDTO 아래와 같이 구성
 
 
 
+# Region
+
+| Description      | Method | URL                                                       | Request                                                | Response          |
+| ---------------- | ------ | --------------------------------------------------------- | ------------------------------------------------------ | ----------------- |
+| region 조회      | GET    | /region/{region_id}<br />** region_id는 법정동코드입니다. |                                                        | RegionDTO         |
+| region 목록 조회 | GET    | /region                                                   | region1 : 지역대분류(시)<br />region2 : 지역중분류(구) | List\<RegionDTO\> |
+
+
+
+<details>
+<summary> <b> region 목록 조회 Request Sample </b>  </summary>
+
+```
+- 대분류(시) 목록을 조회 
+>> /region
+
+- 중분류(구) 목록을 조회   
+>> /region?region1=서울특별시      // 서울특별시에 속해있는 지역 목록을 조회한다.
+
+- 소분류(동) 목록을 조회
+>> /region?region1=서울특별시&region2=강남구   // 서울특별시 강남구에 속해있는 지역 목록을 조회한다. 
+```
+
+<br>
+</details>
+
+
+
+# Subject
+
+| Description       | Method | URL                   | Request               | Response           |
+| ----------------- | ------ | --------------------- | --------------------- | ------------------ |
+| subject 조회      | GET    | /subject/{subject_id} |                       | SubjectDTO         |
+| subject 목록 조회 | GET    | /subject              | subject1 : 주제대분류 | List\<SubjectDTO\> |
+
+<details>
+<summary> <b> subject 목록 조회 Request Sample </b>  </summary>
+
+
+```
+- 대분류 목록을 조회 
+>> /subject
+
+- 소분류 목록을 조회   
+>> /subject?subject1=프로그래밍      // 프로그래밍에 속해있는 소분류 목록을 조회한다. 
+```
+
+<br>
+</details>
+
+
+
 # Participate (x)
 
 | Description | Method | URL                           | Request        | Response                                             |
@@ -294,10 +344,3 @@ ProjectDTO 아래와 같이 구성
 | 삭제        | DELETE | /participate/{participate_id} |                | {member_name :String,<br />project_title :String}    |
 
 
-
-# Region & Subject  (x)
-
-| Description  | Method | URL                    | Request | Response   |
-| ------------ | ------ | ---------------------- | ------- | ---------- |
-| region 조회  | GET    | /region/{region번호}   |         | RegionDTO  |
-| subject 조회 | GET    | /subject/{subject번호} |         | SubjectDTO |
